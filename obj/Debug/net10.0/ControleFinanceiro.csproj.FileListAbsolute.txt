@@ -1,0 +1,14 @@
+C:\Dev\Projeto-Carreira\01-Controle-Financeiro-Console\ControleFinanceiro\bin\Debug\net10.0\ControleFinanceiro.exe
+C:\Dev\Projeto-Carreira\01-Controle-Financeiro-Console\ControleFinanceiro\bin\Debug\net10.0\ControleFinanceiro.deps.json
+C:\Dev\Projeto-Carreira\01-Controle-Financeiro-Console\ControleFinanceiro\bin\Debug\net10.0\ControleFinanceiro.runtimeconfig.json
+C:\Dev\Projeto-Carreira\01-Controle-Financeiro-Console\ControleFinanceiro\bin\Debug\net10.0\ControleFinanceiro.dll
+C:\Dev\Projeto-Carreira\01-Controle-Financeiro-Console\ControleFinanceiro\bin\Debug\net10.0\ControleFinanceiro.pdb
+C:\Dev\Projeto-Carreira\01-Controle-Financeiro-Console\ControleFinanceiro\obj\Debug\net10.0\ControleFinanceiro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dev\Projeto-Carreira\01-Controle-Financeiro-Console\ControleFinanceiro\obj\Debug\net10.0\ControleFinanceiro.AssemblyInfoInputs.cache
+C:\Dev\Projeto-Carreira\01-Controle-Financeiro-Console\ControleFinanceiro\obj\Debug\net10.0\ControleFinanceiro.AssemblyInfo.cs
+C:\Dev\Projeto-Carreira\01-Controle-Financeiro-Console\ControleFinanceiro\obj\Debug\net10.0\ControleFinanceiro.csproj.CoreCompileInputs.cache
+C:\Dev\Projeto-Carreira\01-Controle-Financeiro-Console\ControleFinanceiro\obj\Debug\net10.0\ControleFinanceiro.dll
+C:\Dev\Projeto-Carreira\01-Controle-Financeiro-Console\ControleFinanceiro\obj\Debug\net10.0\refint\ControleFinanceiro.dll
+C:\Dev\Projeto-Carreira\01-Controle-Financeiro-Console\ControleFinanceiro\obj\Debug\net10.0\ControleFinanceiro.pdb
+C:\Dev\Projeto-Carreira\01-Controle-Financeiro-Console\ControleFinanceiro\obj\Debug\net10.0\ControleFinanceiro.genruntimeconfig.cache
+C:\Dev\Projeto-Carreira\01-Controle-Financeiro-Console\ControleFinanceiro\obj\Debug\net10.0\ref\ControleFinanceiro.dll
